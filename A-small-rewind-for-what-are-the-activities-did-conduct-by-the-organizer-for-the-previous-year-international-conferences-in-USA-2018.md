@@ -2,11 +2,11 @@ In the USA students and researchers are said about previous year one organizer h
 
       1) Students are participating in an international conference should register for online 
       2) Such wonderful speakers explain the theme of a conference
-      3)  Conduct by multidisciplinary International conference 
-      4)  Young writes were published their journals in organizers website
-      5)  What will we expect from an upcoming international conference in USA 2019?
+      3) Conduct by multidisciplinary International conference 
+      4) Young writes were published their journals in organizers website
+      5) What will we expect from an upcoming international conference in USA 2019?
 
-**Students are participating in an international conference should register for online **
+**Students are participating in an international conference should register for online**
 
 Students, researchers and another kind of department persons raised the question were, how to register or apply **[international conferences in USA 2018](https://conferencenext.com/conferences/usa)** via online. Some seniors and college professors were said an authenticated website is conferencenext.com could you apply on that site. And then next process was in the organizers have a committee, that committee members were reevaluated our registration form is there ok for them or accepting our details they are sending the notification message from each person.
 
